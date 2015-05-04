@@ -7,10 +7,10 @@
 
 ### Start to work:
 
-* Clone som.js on your machine:
-  * In terminal, type `git clone https://github.com/chenhunghan/som.js.git`. All files in the repository is now in your personal computer.
+* Clone som.js into your machine:
+  * In terminal, type `git clone https://github.com/chenhunghan/som.js.git`. All files in the repository is now in your machine.
 
-* Basic git commands for daily workflow
+* Basic git commands for daily workflows
   1. Track the changes 
     * `git add --all` staging all file in the repository, putting all files you have changed since last commit **on STAGE**, which means the edited files are **tracked** and **ready to be committed**.
     * `git reset` will UNDO `git add --all` in case you make mistakes.
