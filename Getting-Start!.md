@@ -11,7 +11,7 @@
   * In terminal, type `git clone https://github.com/chenhunghan/som.js.git`. All files in the repository is now in your personal computer.
 
 * git commands when you have edited the repository and you want these changes
-  1. to be tracked by git 
+  1. Make git track the changes 
     * `git add --all` staging all file in the repository, putting all files you have changed since last commit **on STAGE**, which means the edited files are **ready to be committed**.
     * `git commit -m "some infos related this commit"` commit all files **on STAGE** with the message, the message should indicate what you have done with these files.
-  2. push to remote server
+  2. Push the commits to remote server
