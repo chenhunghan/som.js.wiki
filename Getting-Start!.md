@@ -1,4 +1,4 @@
-###### Please note: This page is written for developers who is willing to contribute to [som.js](https://github.com/chenhunghan/som.js) project by **git**.
+###### Please note: This page is written for developers who is willing to contribute to [som.js](https://github.com/chenhunghan/som.js) project.
 
 ### Prerequisites:
   * Check git installation by typing `git --version` in terminal. If you have not install git yet, go to <http://git-scm.com> and install the package.
