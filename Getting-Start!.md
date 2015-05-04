@@ -3,9 +3,9 @@
 ### Prerequisites:
   * Check git installation by typing `git --version` in terminal. If you have not install git yet, go to <http://git-scm.com> and install the package.
   * Apply for a Github account
-  * If you are not familiar with commands and workflows of git, take the free course on Udacity: ["How to Use Git and GitHub"](https://www.udacity.com/course/how-to-use-git-and-github--ud775). Super inserting and useful!
+  * If you are not familiar with commands and workflows of git, take the free course on Udacity: ["How to Use Git and GitHub"](https://www.udacity.com/course/how-to-use-git-and-github--ud775). Useful!
 
-### Start to work with the code:
+### Start to work:
 
 * Clone som.js on your machine:
   * In terminal, type `git clone https://github.com/chenhunghan/som.js.git`. All files in the repository is now in your personal computer.
