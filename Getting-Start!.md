@@ -7,5 +7,5 @@ This page is written for developers who is willing to contribute to [som.js](htt
   * In terminal, type `git clone https://github.com/chenhunghan/som.js.git`. All files in the repository is now in your personal computer.
 * If you are not familiar with commands and workflows of git, take the free ["How to Use Git and GitHub"](https://www.udacity.com/course/how-to-use-git-and-github--ud775) course on Udacity. Super inserting and useful!
 * Basic git commands
- * `git add --all` staging all file in the repository, put all files you have changed since last commit on **stage**, which means they become ready to be committed and tracked by git.
+ * `git add --all` staging all file in the repository, putting all files you have changed since last commit on **stage**, which means the changes with the files are **ready to be committed** and tracked by git.
  * `git commit -m "some infos related this commit"`
