@@ -5,7 +5,7 @@
   * Apply for a Github account
   * If you are not familiar with commands and workflows of git, take the free course on Udacity: ["How to Use Git and GitHub"](https://www.udacity.com/course/how-to-use-git-and-github--ud775). Useful!
 
-### Start to work:
+### Start to Work with Git:
 
 * Clone som.js into your machine:
   * In terminal, type `git clone https://github.com/chenhunghan/som.js.git`. All files in the repository is now in your machine.
