@@ -1,6 +1,6 @@
 ###### Please note: This page is written for developers who is willing to contribute to [som.js](https://github.com/chenhunghan/som.js) project by **git**.
 
-### Prerequisite:
+### Prerequisites:
   * Check the installation of git by typing `git --version` in terminal. If you have not install git yet, go to <http://git-scm.com> and install the package.
   * Apply for a Github account
   * If you are not familiar with commands and workflows of git, take the free ["How to Use Git and GitHub"](https://www.udacity.com/course/how-to-use-git-and-github--ud775) course on Udacity. Super inserting and useful!
