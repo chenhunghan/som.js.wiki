@@ -15,5 +15,5 @@
     * `git add --all` staging all file in the repository, putting all files you have changed since last commit **on STAGE**, which means the edited files are **tracked** and **ready to be committed**.
     * `git reset` will UNDO `git add --all` in case you make mistakes.
   2. Commit the changes
-    * `git commit -m "some infos related this commit"` will **commit** all files **on STAGE** with the message you provide in the double colon, the message should indicate what you have done with these files.
+    * `git commit -m "some infos related this commit"` will **commit** all files **on STAGE** with the message you provide in the quotation, the message should indicate what you have done with these files.
   3. Push the commits to remote server
