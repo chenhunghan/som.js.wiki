@@ -22,3 +22,5 @@
 
   3. Push changes to Github
      * `git push` push all committed changes to Github! There is no way to revert the remote push but you could revert to any commits if you find mistakes.
+  4. Pull changes by other developers from Github
+     * `git pull` will pull committed changes by other developers and compare those changes with your local version. You may need to resolve some conflicts before the merge. Don't worry, git will guide you through the merge process.
