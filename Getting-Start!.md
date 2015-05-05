@@ -17,7 +17,8 @@
   2. Commit the changes
     * `git commit -m "some infos related this commit"` will **commit** all files **on STAGE** with the message you provide in the quotation, the message should indicate what you have done with these files.
     * **UNDO**:
-       * If you find typos in the commit message, you should use `git commit --amend -m "corrected message"` to edit the commit infos without making a new commit. You could also simply type `git commit --amend` to open the editor to edit the previous commit message. 
+       * If you find typos in the committed message, you should use `git commit --amend -m "corrected message"` to edit the commit infos without making a new commit.
+       * If you want to add/remove some files or making some editing without making a new commit, you could simply type `git add --all` to stage the new changes and type `git commit --amend`. This command will combine all the changes to the previous commit without making a new commit.
 
   3. Push changes to Github
    * 
