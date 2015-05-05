@@ -27,3 +27,5 @@
      * `git pull` will pull committed changes by other developers and compare those changes with your local version. You may need to resolve some conflicts before the merge. Don't worry, git will guide you through the merge process.
 
 ### Make a branch for new features or new experiments
+
+  Making branches is a wonderful feature offer by git. You are freely to make new experiments on your code without effecting the stable master branch.
