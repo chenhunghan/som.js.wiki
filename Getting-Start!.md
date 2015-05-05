@@ -21,4 +21,4 @@
        * If you want to add/remove some files or making some editing without making a new commit, you could simply type `git add --all` to stage the new changes and type `git commit --amend --no-edit`. This command will combine all the changes to the previous commit without making a new commit.
 
   3. Push changes to Github
-   * `git push` push all committed changes to Github! There is no way to revert the remote push but you could revert to any commits if you find mistakes.
+     * `git push` push all committed changes to Github! There is no way to revert the remote push but you could revert to any commits if you find mistakes.
