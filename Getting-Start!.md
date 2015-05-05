@@ -26,4 +26,4 @@
   4. Pull changes by other developers from Github
      * `git pull` will pull committed changes by other developers and compare those changes with your local version. You may need to resolve some conflicts before the merge. Don't worry, git will guide you through the merge process.
 
-* Make a branch for new features or new experiments
+### Make a branch for new features or new experiments
